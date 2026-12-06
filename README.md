@@ -1,4 +1,4 @@
-# Portfolio personal de Pablo Lázaro Garay
+# Portfolio personal de Pablo Lázaro 
 
 Este repositorio contiene los archivos de mi página web personal, creada para presentar mi perfil como estudiante de Magisterio de Educación Primaria y futuro docente.
 
