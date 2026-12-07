@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f1eb">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta name="description" content="Portfolio y currículum de Pablo Lázaro Garay, estudiante de Magisterio.">
+  <title>Pablo Lázaro Garay — Maestro en formación</title>
+  <style>
+    :root{--paper:#ffffff;--ink:#10182f;--muted:#667085;--blue:#245bff;--pale:#edf2ff;--line:#dbe2ef;--white:#ffffff;--serif:Cambria,'Times New Roman',serif;--sans:Cambria,'Times New Roman',serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1160px,calc(100% - 64px));margin:auto}.topbar{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:760;letter-spacing:-.04em;font-size:17px}.brand span{color:var(--blue)}nav{display:flex;align-items:center;gap:32px;font-size:12px;color:#46534c}nav a:hover{color:var(--blue)}.nav-cta{padding:10px 15px;border:1px solid var(--ink);border-radius:100px!important;color:var(--ink)}.nav-cta:hover{background:var(--ink);color:var(--white)}.menu{display:none;border:0;background:none;font-size:22px;color:var(--ink);cursor:pointer}
+    .hero{min-height:500px;padding:40px 0;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:60px}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--blue);font-size:11px;font-weight:750;letter-spacing:.13em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:100%;background:#245bff;box-shadow:0 0 0 4px #245bff22}.hero h1{font-size:clamp(52px,6.6vw,88px);line-height:1;letter-spacing:-.07em;font-weight:580;margin:20px 0 22px;max-width:none;white-space:nowrap}.hero h1 em{font-family:var(--serif);font-weight:400;color:var(--blue);letter-spacing:-.08em}.lead{max-width:570px;font-size:clamp(19px,1.65vw,22px);line-height:1.58;color:#515e78}.hero-actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;gap:11px;padding:13px 18px;border-radius:100px;font-size:12px;font-weight:700;transition:transform .2s,background .2s}.button:hover{transform:translateY(-2px)}.button-dark{background:var(--blue);color:#fff}.button-light{border:1px solid var(--line)}.button-light:hover{background:var(--white)}.arrow{font-size:16px;line-height:10px}.hero-art{position:relative;min-height:440px;display:grid;place-items:center}.orbit{position:absolute;width:370px;height:370px;border:1px solid #d4def2;border-radius:50%;transform:rotate(-25deg) scaleY(.66)}.orbit:after{content:'';position:absolute;inset:23px;border:1px dashed #d4def2;border-radius:50%}.sun{position:absolute;width:22px;height:22px;border-radius:50%;background:var(--pale);right:18%;top:19%;box-shadow:0 0 0 8px #245bff28}.profile-card{z-index:1;position:relative;width:340px;padding:16px;background:var(--white);box-shadow:0 20px 70px #27372c19;transform:rotate(1deg)}.profile-photo{height:330px;background:linear-gradient(145deg,#dfe7ff,#b7c8ff 52%,#7f9bff);position:relative;overflow:hidden;display:grid;place-items:center}.profile-photo:before{content:'';position:absolute;width:185px;height:185px;border-radius:50%;background:#edf2ff;top:44px;left:45px}.profile-photo:after{content:'';position:absolute;width:230px;height:150px;border-radius:50% 50% 0 0;background:#2643b6;bottom:-75px;left:12px}.silhouette{position:absolute;z-index:1;top:81px;width:86px;height:110px;border-radius:46% 46% 35% 35%;background:#9cb2ff}.silhouette:before{content:'';position:absolute;width:94px;height:50px;border-radius:55% 55% 28% 25%;background:#162442;top:-8px;left:-4px}.silhouette:after{content:'';position:absolute;top:82px;left:-49px;width:185px;height:115px;border-radius:90px 90px 0 0;background:#2643b6}.photo-note{position:absolute;bottom:13px;left:13px;z-index:2;color:#fff;font-size:9px;letter-spacing:.14em;text-transform:uppercase}.card-caption{display:flex;justify-content:space-between;align-items:center;padding-top:13px;font-size:10px;color:var(--muted)}.card-caption b{color:var(--ink);font-size:12px}.badge{position:absolute;left:50%;right:auto;bottom:2px;padding:10px 15px;background:var(--pale);font-size:10px;font-weight:750;letter-spacing:.05em;transform:translateX(-50%);z-index:3;white-space:nowrap}.hero-index{position:absolute;left:2%;top:17%;font:italic 13px var(--serif);color:var(--muted)}
+    .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;overflow:hidden;white-space:nowrap;color:#526058;font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase}.ticker-inner{display:flex;justify-content:space-between;gap:32px}.ticker span{display:flex;align-items:center;gap:32px}.ticker i{font-style:normal;color:var(--blue);font-size:16px}
+    section{scroll-margin-top:30px}.section{padding:104px 0}.section-head{display:grid;grid-template-columns:.7fr 1.3fr;gap:40px;margin-bottom:52px;align-items:start}.section-kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:750;color:var(--blue);padding-top:11px}.section-title{font-size:clamp(36px,5vw,58px);letter-spacing:-.065em;line-height:1.04;font-weight:560;margin:0;max-width:700px}.section-title em{font:italic 1em var(--serif);color:var(--blue)}.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:82px}.intro-copy{font-size:19px;line-height:1.7;color:#384563;max-width:590px}.intro-copy p{margin:0 0 18px}.note-card{padding:28px;background:#edf2ff;border-radius:3px;align-self:start}.snapshot-title{font-size:13px;font-weight:750;color:var(--blue);letter-spacing:.08em;text-transform:uppercase}.snapshot{padding:0 0 0 17px;margin:18px 0 0;color:#384563;font-size:12px;line-height:1.75}.snapshot li{padding:4px 0}.note-card .quote-by{margin-top:24px;color:var(--blue);font-size:10px;font-weight:750;letter-spacing:.1em;text-transform:uppercase}.note-card .quote-by{margin-top:24px;color:var(--blue);font-size:10px;font-weight:750;letter-spacing:.1em;text-transform:uppercase}.values{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:64px}.value{background:var(--paper);padding:24px 24px 27px}.value-num{font:italic 14px var(--serif);color:var(--blue)}.value h3{margin:23px 0 7px;font-size:16px;letter-spacing:-.03em}.value p{color:var(--muted);font-size:12px;line-height:1.7;margin:0;max-width:280px}
+    .work-section{background:#fff;color:var(--ink);padding:100px 0}.work-section .section-kicker{color:var(--blue)}.work-section .section-title em{color:var(--blue)}.work-sub{color:#667085;font-size:13px;max-width:500px;margin:17px 0 0;line-height:1.75}.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{min-height:270px;padding:25px;border:1px solid var(--line);position:relative;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transition:border-color .2s,transform .2s}.project:hover{border-color:var(--blue);transform:translateY(-3px)}.project-top{display:flex;justify-content:space-between;align-items:center}.project-label{font-size:9px;text-transform:uppercase;letter-spacing:.14em;color:var(--blue);font-weight:750}.project-plus{font-size:20px;color:#7782a0}.project-art{height:86px;display:flex;align-items:center;gap:8px;opacity:.9}.block{height:56px;width:56px;background:#dfe7ff;border:1px solid #6f8fff;display:grid;place-items:center;font:italic 18px var(--serif);color:var(--blue)}.block:nth-child(2){height:70px;width:80px;background:#245bff;color:#fff;transform:rotate(-4deg);font-size:24px}.block:nth-child(3){border-radius:50%;width:48px;height:48px;background:#8198ff;border:0}.project h3{font-size:21px;letter-spacing:-.04em;margin:8px 0 5px;font-weight:560}.project p{font-size:11px;color:#667085;margin:0}.project-foot{display:flex;justify-content:space-between;align-items:center;margin-top:20px;color:#667085;font-size:9px;text-transform:uppercase;letter-spacing:.1em}.draft-tag{color:var(--blue);font-weight:700}
+    .resume{display:grid;grid-template-columns:.7fr 1.3fr;gap:72px}.resume-aside{position:sticky;top:25px;align-self:start}.resume-aside h3{font-size:13px;margin:0 0 10px}.resume-aside p{font-size:11px;color:var(--muted);line-height:1.7;margin:0 0 26px}.skill-tags{display:flex;flex-wrap:wrap;gap:7px}.skill-tags span{border:1px solid var(--line);border-radius:40px;padding:7px 10px;font-size:10px;color:#4f5c54}.timeline{border-top:1px solid var(--line)}.entry{display:grid;grid-template-columns:140px 1fr;gap:25px;padding:25px 0;border-bottom:1px solid var(--line)}.entry-date{font-size:10px;color:var(--blue);text-transform:uppercase;letter-spacing:.08em;font-weight:750}.entry h3{font-size:17px;letter-spacing:-.035em;margin:0 0 5px}.entry .place{font-size:11px;color:var(--muted);margin:0 0 10px}.entry .desc{font-size:12px;color:#536058;max-width:530px;margin:0;line-height:1.7}.status{display:inline-block;margin-top:11px;font-size:9px;background:#edf2ff;color:var(--blue);padding:5px 8px;border-radius:20px;font-weight:700}
+    .contact{background:#fff;border-top:1px solid var(--line);padding:82px 0}.contact-inner{display:flex;align-items:end;justify-content:space-between;gap:35px}.contact h2{font-size:clamp(42px,6.6vw,78px);line-height:.98;letter-spacing:-.075em;font-weight:550;margin:20px 0 0;max-width:690px}.contact h2 em{font:italic 1em var(--serif);color:var(--blue)}.contact-copy{font-size:13px;color:#536058;max-width:230px;margin-bottom:7px;line-height:1.7}.footer{padding:21px 0;display:flex;justify-content:space-between;color:#69736c;font-size:10px}.footer b{color:var(--ink)}
+    @media(max-width:760px){.wrap{width:min(100% - 38px,560px)}.topbar{height:67px}nav{display:none;position:absolute;z-index:5;top:67px;left:0;right:0;background:var(--paper);padding:20px 22px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}nav.open{display:flex}.menu{display:block}.hero{padding:55px 0 38px;grid-template-columns:1fr;gap:15px;min-height:auto}.hero h1{font-size:clamp(40px,10.5vw,56px);margin-top:23px}.lead{font-size:18px}.hero-art{min-height:440px}.profile-card{width:300px}.profile-photo{height:290px}.profile-photo:before{top:31px;left:36px}.silhouette{top:69px}.hero-index{top:10%;left:0}.section{padding:72px 0}.section-head{grid-template-columns:1fr;gap:16px;margin-bottom:34px}.section-title{font-size:42px}.intro-grid{grid-template-columns:1fr;gap:24px}.intro-copy{font-size:16px}.values{grid-template-columns:1fr;margin-top:38px}.value{padding:19px 20px}.value h3{margin:12px 0 5px}.work-section{padding:72px 0}.project-grid{grid-template-columns:1fr}.project{min-height:245px}.resume{grid-template-columns:1fr;gap:35px}.resume-aside{position:static}.entry{grid-template-columns:1fr;gap:8px}.contact{padding:67px 0}.contact-inner{align-items:flex-start;flex-direction:column}.contact h2{font-size:53px}.footer{gap:20px;flex-wrap:wrap}.ticker-inner{justify-content:flex-start}.ticker span{flex:none}}
+    @media print{body{background:#fff;font-size:11px}.wrap{width:100%;max-width:none}.topbar{height:48px}.topbar nav,.menu,.hero-actions,.ticker,.hero-art,.project-plus,.contact,.footer{display:none!important}.hero{min-height:0;padding:24px 0 16px;display:block}.hero h1{font-size:55px;margin:18px 0 12px}.lead{font-size:12px;max-width:700px}.section,.work-section{padding:24px 0;background:#fff;color:#10182f}.section-head{margin-bottom:20px}.section-title{font-size:30px}.work-section .section-kicker,.work-section .section-title em{color:#245bff}.work-sub{color:#515e78}.project{min-height:150px;border-color:#aaa;padding:15px}.project-grid{gap:8px}.project-art{height:46px}.block{height:34px;width:34px}.block:nth-child(2){height:42px;width:54px}.block:nth-child(3){width:34px;height:34px}.project h3{font-size:15px}.resume{gap:25px}.resume-aside{position:static}.entry{padding:12px 0;grid-template-columns:110px 1fr}.contact{display:none}.values{margin-top:25px}.value{padding:12px}.value h3{margin:12px 0 4px}.note-card{padding:15px}.intro-grid{gap:30px}.intro-copy{font-size:13px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+      .profile-photo:before,.profile-photo:after{content:none!important}.profile-img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;object-position:50% 56%}
+    /* Estilos exclusivos del bloque Sobre mí */
+    #sobre-mi .about-intro{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:end;margin-bottom:30px}
+    #sobre-mi .about-kicker{display:inline-flex;color:var(--blue);font-size:10px;font-weight:800;letter-spacing:.16em;margin:0 0 14px}
+    #sobre-mi .about-lead{font-size:clamp(19px,2.1vw,25px);line-height:1.55;letter-spacing:-.025em;margin:0;max-width:680px}
+    #sobre-mi .about-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+    #sobre-mi .about-stat{min-height:100px;border:1px solid var(--line);border-radius:13px;background:#fff;padding:13px;display:flex;flex-direction:column;justify-content:center;gap:4px}
+    #sobre-mi .about-stat strong{font-size:23px;line-height:1;color:var(--blue);letter-spacing:-.06em}
+    #sobre-mi .about-stat span{font-size:9px;line-height:1.4;color:var(--muted)}
+    #sobre-mi .about-main{display:grid;grid-template-columns:1.08fr .92fr;gap:25px;align-items:start}
+    #sobre-mi .about-stories{display:grid;gap:11px}
+    #sobre-mi .about-card{padding:19px 21px 20px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:13px;box-shadow:0 10px 24px #17255408}
+    #sobre-mi .about-card-top{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--blue);font-size:10px;font-weight:800}
+    #sobre-mi .about-chip{display:inline-block;padding:6px 9px;border-radius:30px;background:var(--pale);color:var(--blue);font-size:8px;font-weight:800;letter-spacing:.1em}
+    #sobre-mi .about-card h3{margin:12px 0 7px;font-size:17px;letter-spacing:-.035em}
+    #sobre-mi .about-card p{margin:0 0 8px;color:#46516a;font-size:12px;line-height:1.72}
+    #sobre-mi .about-card p:last-child{margin-bottom:0}
+    #sobre-mi .about-gallery{display:grid;gap:12px;position:sticky;top:24px}
+    #sobre-mi .about-photo{margin:0;position:relative;overflow:hidden;border-radius:17px;background:var(--pale);box-shadow:0 15px 34px #17255416}
+    #sobre-mi .about-photo-wide{aspect-ratio:1.36}
+    #sobre-mi .about-photo-tall{width:78%;margin-left:auto;aspect-ratio:1.12}
+    #sobre-mi .about-photo img{width:100%;height:100%;display:block;object-fit:cover}
+    #sobre-mi .about-photo-wide img{object-position:68% 45%}
+    #sobre-mi .about-photo-tall img{object-position:50% 100%}
+    #sobre-mi .about-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 13px 11px;background:linear-gradient(transparent,#10182fd9);color:#fff;font-size:10px;font-weight:750;display:flex;justify-content:space-between;gap:8px;align-items:end}
+    #sobre-mi .about-photo figcaption span{font-size:8px;letter-spacing:.12em}
+    #sobre-mi .about-gallery-note{display:flex;gap:9px;align-items:center;color:var(--muted);font-size:10px;justify-content:flex-end}
+    #sobre-mi .about-gallery-dot{width:7px;height:7px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px var(--pale)}
+    #sobre-mi .about-outro{display:flex;justify-content:space-between;align-items:center;gap:30px;margin:27px 0 0;padding:22px 24px;border-radius:15px;background:#f7f9ff;border:1px solid var(--line)}
+    #sobre-mi .about-outro h3{margin:8px 0 0;font-size:19px;letter-spacing:-.04em}
+    #sobre-mi .about-outro p{max-width:460px;margin:0;color:#46516a;font-size:12px;line-height:1.7}
+    #sobre-mi .values{margin-top:15px}
+    @media(max-width:760px){#sobre-mi .about-intro,#sobre-mi .about-main{grid-template-columns:1fr;gap:19px}#sobre-mi .about-stats{grid-template-columns:repeat(2,1fr)}#sobre-mi .about-stat{min-height:80px}#sobre-mi .about-gallery{position:static;grid-template-columns:1.05fr .95fr;align-items:end}#sobre-mi .about-photo-wide{aspect-ratio:.86}#sobre-mi .about-photo-tall{width:100%;aspect-ratio:.86}#sobre-mi .about-gallery-note{grid-column:1/-1}#sobre-mi .about-outro{align-items:flex-start;flex-direction:column;gap:14px}#sobre-mi .about-card{padding:17px 17px 18px}}
+  
+    /* Jerarquía y alternancia visual de secciones */
+    #sobre-mi.about-section{background:#f2f6ff}
+    #sobre-mi .about-main{grid-template-columns:1.04fr .96fr;gap:32px}
+    #sobre-mi .about-stories{gap:13px}
+    #sobre-mi .about-lead{font-size:clamp(18px,2.1vw,23px);line-height:1.6;margin:0 0 7px;padding:4px 0 9px;color:var(--ink)}
+    #sobre-mi .about-card{padding:18px 20px;border:1px solid #d5def2;border-left:3px solid var(--blue);border-radius:12px;box-shadow:none}
+    #sobre-mi .about-card:nth-of-type(even){background:#e6eeff}
+    #sobre-mi .about-card:nth-of-type(odd){background:#fff}
+    #sobre-mi .about-card h3{margin:10px 0 6px;font-size:16px}
+    #sobre-mi .about-card p{font-size:12px;line-height:1.67}
+    #sobre-mi .about-gallery{position:sticky;top:24px;gap:14px}
+    #sobre-mi .about-photo{border-radius:14px;box-shadow:0 12px 28px #17255414}
+    #sobre-mi .about-photo-wide{aspect-ratio:1.43}
+    #sobre-mi .about-photo-tall{width:82%;aspect-ratio:1.35}
+    #sobre-mi .about-photo-wide img{object-position:70% 45%}
+    #sobre-mi .about-photo-tall img{object-position:50% 100%}
+    #curriculum.curriculum-section{background:#fff}
+    #curriculum .entry{padding:19px 16px;grid-template-columns:145px 1fr;border:0;border-bottom:1px solid var(--line);border-radius:8px}
+    #curriculum .entry:nth-child(even){background:#f2f6ff}
+    #contacto.contact{background:#f2f6ff;border-top:0}
+    #contacto .contact-copy{max-width:410px;font-size:13px;color:#46516a}
+    #contacto .contact-copy p{margin:0 0 15px;line-height:1.7}
+    #contacto .contact-links{display:grid;gap:8px}
+    #contacto .contact-button{display:grid;grid-template-columns:30px 1fr 16px;gap:11px;align-items:center;padding:11px 13px;border:1px solid #d7e0f3;border-radius:11px;background:#fff;color:var(--ink);font-size:12px;font-weight:700;transition:transform .18s,border-color .18s,background .18s}
+    #contacto .contact-button:hover{transform:translateX(3px);border-color:var(--blue)}
+    #contacto .contact-icon{display:grid;place-items:center;width:27px;height:27px;border-radius:8px;background:#e8efff;color:var(--blue);font-size:11px;font-weight:850}
+    #contacto .contact-arrow{color:var(--blue);font-size:16px}
+    #contacto .contact-button.email{background:var(--blue);color:#fff;border-color:var(--blue)}
+    #contacto .contact-button.email .contact-icon{background:#fff;color:var(--blue)}
+    #contacto .contact-button.email .contact-arrow{color:#fff}
+    #contacto .contact-button.linkedin .contact-icon{background:#e8efff;color:var(--blue)}
+    
+    @media(max-width:760px){#sobre-mi .about-main{grid-template-columns:1fr;gap:22px}#sobre-mi .about-gallery{position:static;grid-template-columns:1fr 1fr;align-items:start}#sobre-mi .about-photo-wide,#sobre-mi .about-photo-tall{width:100%;aspect-ratio:.86}#sobre-mi .about-photo-wide img{object-position:70% 45%}#curriculum .entry{grid-template-columns:1fr;gap:7px}#contacto .contact-copy{max-width:none;width:100%}#contacto .contact-button{grid-template-columns:30px 1fr 16px}}
+  
+    #contacto .contact-button.instagram .contact-icon{background:linear-gradient(135deg,#7638fa 0%,#ed3478 55%,#ffb547 100%);color:#fff}
+    #contacto .instagram-logo{display:block;width:17px;height:17px}
+    #contacto .instagram-logo rect,#contacto .instagram-logo circle{fill:none;stroke:currentColor;stroke-width:1.8}
+    #contacto .instagram-logo .ig-dot{fill:currentColor;stroke:none}
+    @media(max-width:760px){.hero-art{min-height:440px}.profile-card{width:min(300px,90vw)}.profile-photo{height:290px}.badge{bottom:0}}
+  
+    /* Foto de grupo completa, datos curriculares y edad dinámica */
+    #sobre-mi .about-photo-tall{width:100%;margin-left:0;aspect-ratio:auto}
+    #sobre-mi .about-photo-tall img{width:100%;height:auto;object-fit:contain;object-position:center;display:block}
+    #sobre-mi .about-photo-tall figcaption{position:static;background:none;color:var(--muted);padding:9px 3px 1px;font-size:10px}
+    #sobre-mi .about-photo-tall figcaption span{color:var(--blue)}
+    .age-highlight{color:var(--blue);font-weight:750;white-space:nowrap}
+    #curriculum .resume-aside{display:grid;gap:12px}
+    #curriculum .resume-aside-block{padding:18px 19px;border:1px solid var(--line);border-radius:12px;background:#fff}
+    #curriculum .resume-aside-block:nth-child(even){background:#f2f6ff}
+    #curriculum .resume-aside-block h3{margin:0 0 12px;color:var(--blue);font-size:12px;letter-spacing:.04em}
+    #curriculum .competency-list{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+    #curriculum .competency-list li{position:relative;padding-left:17px;font-size:11px;line-height:1.55;color:#46516a}
+    #curriculum .competency-list li:before{content:'';position:absolute;left:0;top:.52em;width:6px;height:6px;border-radius:50%;background:var(--blue)}
+    #curriculum .language-list{display:grid;gap:7px}
+    #curriculum .language-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 10px;border-radius:8px;background:#fff;font-size:11px;color:#46516a}
+    #curriculum .language-row strong{color:var(--ink);font-size:10px}
+    #curriculum .resume-tag{display:inline-flex;padding:7px 10px;border-radius:30px;background:var(--pale);color:var(--blue);font-size:10px;font-weight:700}
+    @media(max-width:760px){#curriculum .resume-aside{grid-template-columns:1fr}#sobre-mi .about-photo-tall{aspect-ratio:auto}#sobre-mi .about-photo-tall img{height:auto}}
+  
+    .hero-index{display:none}
+    .hero h1 em{white-space:nowrap}
+    #curriculum .resume-aside-block{padding:22px 22px}
+    #curriculum .resume-aside-block h3{font-size:15px;margin-bottom:15px}
+    #curriculum .competency-list{gap:12px}
+    #curriculum .competency-list li{font-size:14px;line-height:1.6;padding-left:20px}
+    #curriculum .competency-list li:before{width:7px;height:7px;top:.55em}
+    #curriculum .language-row{padding:10px 12px;font-size:14px}
+    #curriculum .language-row strong{font-size:12px}
+    #curriculum .resume-aside-block{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+    #curriculum .resume-aside-block:hover{transform:translateY(-2px);border-color:#a9bcff;box-shadow:0 10px 24px #245bff14}
+    @media(max-width:760px){.hero{padding:34px 0 24px}.hero h1{font-size:clamp(38px,10vw,54px)}.lead{font-size:18px}}
+  
+    #sobre-mi .about-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start;position:sticky;top:24px}
+    #sobre-mi .about-photo-wide{grid-column:1/-1;width:100%;aspect-ratio:1.43}
+    #sobre-mi .about-photo-wide img{width:100%;height:100%;object-fit:cover;display:block}
+    #sobre-mi .about-photo-tall,#sobre-mi .about-photo-extra{width:100%;margin:0;aspect-ratio:auto;align-self:start}
+    #sobre-mi .about-photo-tall img,#sobre-mi .about-photo-extra img{width:100%;height:auto;object-fit:contain;display:block}
+    #sobre-mi .about-photo-tall figcaption,#sobre-mi .about-photo-extra figcaption{position:static;background:none;color:var(--muted);padding:8px 2px 0;font-size:10px}
+    #sobre-mi .about-photo-tall figcaption span,#sobre-mi .about-photo-extra figcaption span{color:var(--blue)}
+    @media(max-width:760px){#sobre-mi .about-gallery{position:static;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#sobre-mi .about-photo-wide{grid-column:1/-1;aspect-ratio:1.4}#sobre-mi .about-photo-tall,#sobre-mi .about-photo-extra{width:100%;aspect-ratio:auto}#sobre-mi .about-photo-tall img,#sobre-mi .about-photo-extra img{height:auto}}
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#inicio" aria-label="Pablo Lázaro, inicio">PL<span>.</span></a>
+    <button class="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav aria-label="Navegación principal">
+      <a href="#sobre-mi">Sobre mí</a><a href="#curriculum">Experiencia y formación</a>
+      <a class="nav-cta" href="#contacto">Contacto <span class="arrow">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="wrap hero" id="inicio">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Estudiante de Magisterio</div>
+        <h1>Pablo <em>Lázaro.</em></h1>
+        <p class="lead">Estudio Magisterio de Educación Primaria en Zaragoza. Busco oportunidades en centros educativos y doy clases particulares de inglés, con una forma de enseñar cercana, curiosa e inclusiva.</p>
+        <div class="hero-actions"><a class="button button-dark" href="mailto:pablolazarogaray@gmail.com?subject=Oportunidad%20educativa">Contactar por correo <span class="arrow">↗</span></a><a class="button button-light" href="#curriculum">Ver mi experiencia <span class="arrow">↓</span></a><a class="button button-light" href="assets/cv-pablo-lazaro.pdf" download="Pablo-Lazaro-Garay-CV.pdf">Descargar CV <span class="arrow">↓</span></a></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustración editorial de perfil">
+        <div class="orbit"></div><div class="sun"></div>
+        <div class="profile-card"><div class="profile-photo"><img class="profile-img" src="assets/pablo-profile.jpeg" alt="Pablo Lázaro en Nueva York"><span class="photo-note">Una experiencia que cruza fronteras</span></div><div class="card-caption"><b>Pablo Lázaro Garay</b><span>Maestro en formación</span></div></div><div class="badge">EDUCACIÓN CON CURIOSIDAD ↗</div>
+      </div>
+    </section>
+<section class="section about-section" id="sobre-mi"><div class="wrap">
+      <div class="section-head"><div class="section-kicker">01 / Sobre mí</div><h2 class="section-title">Mi camino<br><em>en educación.</em></h2></div>
+      <div class="about-main">
+        <div class="about-stories">
+          <p class="about-lead">Soy futuro docente de <span class="age-highlight"><span id="pablo-age">19</span> años</span> y estudio el Grado en Magisterio en Educación Primaria en Zaragoza. Me gusta el trabajo con niños y adolescentes, y a lo largo de los últimos años he buscado experiencias que me obliguen a cuidar, enseñar y trabajar en equipo de verdad.</p>
+          <article class="about-card"><div class="about-card-top"><span>01</span><span class="about-chip">EXPERIENCIA INTERNACIONAL</span></div><h3>Campamento y vida en Estados Unidos</h3><p>Trabajo como monitor en un campamento de verano en Nueva York y acabo de renovar mi puesto para volver el próximo verano. Allí atiendo a niños y jóvenes, respondo de su seguridad y bienestar, y me comunico constantemente en inglés.</p><p>Antes viví un año en Ohio, lo que me permitió consolidar mi inglés hasta obtener un nivel B2 certificado y adquirir una forma de trabajar con las personas que es paciente, cercana y organizada.</p></article>
+          <article class="about-card"><div class="about-card-top"><span>02</span><span class="about-chip">EXPERIENCIA EDUCATIVA</span></div><h3>En el aula y en la comunidad</h3><p>He sido profesor auxiliar en el Colegio Cantín y Gamboa, con certificación de la Universidad de Zaragoza, y doy clases particulares de inglés desde 2025. También colaboro como auxiliar de apoyo en el Comedor Social del Carmen, donde acumulé más de 120 horas certificadas.</p></article>
+          <article class="about-card"><div class="about-card-top"><span>03</span><span class="about-chip">INTERESES Y FORMACIÓN</span></div><h3>Acompañamiento, valores y tecnología</h3><p>Me interesa especialmente el acompañamiento al alumnado, la educación en valores y el uso responsable de la tecnología en el aula. He completado 25 horas de cursos de Anthropic (Claude Academy) sobre inteligencia artificial aplicada, para entender qué puede aportar y dónde están sus límites.</p></article>
+        </div>
+        <aside class="about-gallery" aria-label="Fotografías de mi experiencia en el campamento">
+          <figure class="about-photo about-photo-wide"><img src="assets/camp-equipo.jpeg" alt="Pablo con varios campistas en el campamento de verano"><figcaption>Camp Chipinaw &amp; Silver Lake <span>VERANO 2026</span></figcaption></figure>
+          <figure class="about-photo about-photo-tall"><img src="assets/camp-grupo.jpeg" alt="Pablo junto al grupo de jóvenes del campamento"><figcaption>Campamento de verano <span>NUEVA YORK</span></figcaption></figure>
+          <figure class="about-photo about-photo-extra"><img src="assets/camp-actividad.png" alt="Pablo comparte una actividad con varios campistas"><figcaption>Tiempo compartido en el campamento <span>VERANO 2026</span></figcaption></figure>
+        </aside>
+      </div>
+    </div></section>
+<section class="section curriculum-section" id="curriculum"><div class="wrap"><div class="section-head"><div class="section-kicker">03 / Currículum</div><h2 class="section-title">Experiencia,<br><em>formación y competencias.</em></h2></div>
+      <div class="resume"><aside class="resume-aside">
+          <section class="resume-aside-block"><h3>Competencias</h3><ul class="competency-list"><li>Comunicación efectiva y trato cercano</li><li>Aprendizaje rápido y adaptación</li><li>Trabajo en equipo</li><li>Organización y responsabilidad</li><li>Actitud flexible y resolutiva</li></ul></section>
+          <section class="resume-aside-block"><h3>Idiomas</h3><div class="language-list"><div class="language-row"><span>Inglés</span><strong>B2 · certificado</strong></div><div class="language-row"><span>Francés</span><strong>A2 · básico</strong></div></div></section>
+          <section class="resume-aside-block resume-extra"><h3>Otros datos</h3><span class="resume-tag">Permiso de conducir B</span></section>
+        </aside>
+        <div class="timeline">
+          <article class="entry"><div class="entry-date">Verano 2026 · regreso en 2027</div><div><h3>Monitor de campamento</h3><p class="place">Camp Chipinaw &amp; Silver Lake · Nueva York, Estados Unidos</p><p class="desc">Durante ocho semanas acompañé y atendí a niños y jóvenes, velando por su seguridad y bienestar en el campamento. Colaboré con el equipo de monitores y asumí puntualmente tareas de mayor responsabilidad. La convivencia diaria en inglés reforzó mi liderazgo, comunicación y capacidad de trabajo en equipo. He renovado mi puesto para volver en el verano de 2027.</p></div></article>
+          <article class="entry"><div class="entry-date">Desde 2025</div><div><h3>Profesor particular de inglés</h3><p class="place">Clases particulares · Zaragoza</p><p class="desc">Desde 2025 doy clases particulares de inglés y ofrezco apoyo individual al alumnado. Esta experiencia me permite poner en práctica una comunicación clara, paciencia y cercanía. Mi nivel B2 certificado, el año que viví en Ohio y el verano de trabajo en Estados Unidos refuerzan mi experiencia con el idioma.</p></div></article>
+          <article class="entry"><div class="entry-date">Curso 2025</div><div><h3>Voluntario como profesor auxiliar</h3><p class="place">Colegio Cantín y Gamboa · Zaragoza</p><p class="desc">Apoyé directamente al profesorado en el aula de Educación Primaria. Fue mi primer contacto práctico con la docencia y una oportunidad para aplicar conocimientos del Grado en Magisterio. Voluntariado con certificación oficial de la Universidad de Zaragoza.</p></div></article>
+          <article class="entry"><div class="entry-date">2023—2024</div><div><h3>Auxiliar de apoyo en comedor social</h3><p class="place">Comedor Social del Carmen · Zaragoza</p><p class="desc">Acumulé más de 120 horas certificadas de atención y servicio directo a usuarios. Organicé turnos y reparto de alimentos, coordiné con el equipo y colaboré en la gestión de situaciones dinámicas. La experiencia reforzó mi comunicación, empatía y capacidad para resolver problemas.</p></div></article>
+          <article class="entry"><div class="entry-date">Formación</div><div><h3>Grado en Magisterio de Educación Primaria</h3><p class="place">En curso · Zaragoza</p><p class="desc">Bachillerato en Ciencias Sociales y Humanidades y Educación Secundaria Obligatoria.</p></div></article>
+          <article class="entry"><div class="entry-date">25 horas</div><div><h3>Inteligencia artificial aplicada</h3><p class="place">Anthropic · Claude Academy</p><p class="desc">Formación sobre usos y límites de la inteligencia artificial en contextos educativos.</p></div></article>
+        </div></div></div>
+    </div></section>
+    <section class="contact" id="contacto"><div class="wrap contact-inner"><div><div class="eyebrow"><span class="dot"></span> Contacto</div><h2>¿Hablamos de<br><em>educación?</em></h2></div><div class="contact-copy"><p>Busco oportunidades en centros educativos y proyectos de Primaria. También ofrezco clases particulares de inglés en Zaragoza. Si tienes una propuesta o quieres hablar de clases, escríbeme.</p><div class="contact-links"><a class="contact-button email" href="mailto:pablolazarogaray@gmail.com?subject=Oportunidad%20educativa"><span class="contact-icon">@</span><span>pablolazarogaray@gmail.com</span><span class="contact-arrow">↗</span></a><a class="contact-button linkedin" href="https://www.linkedin.com/in/pablo-l%C3%A1zaro-garay-45823b43b" target="_blank" rel="noopener noreferrer"><span class="contact-icon">in</span><span>LinkedIn</span><span class="contact-arrow">↗</span></a><a class="contact-button instagram" href="https://www.instagram.com/pablolazarooo07/" target="_blank" rel="noopener noreferrer"><span class="contact-icon"><svg class="instagram-logo" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.1" y="3.1" width="17.8" height="17.8" rx="5.1"/><circle cx="12" cy="12" r="4"/><circle class="ig-dot" cx="17.5" cy="6.7" r="1"/></svg></span><span>@pablolazarooo07</span><span class="contact-arrow">↗</span></a></div></div></div></section>
+  </main>
+  <footer class="wrap footer"><span>© <span id="year">2026</span> <b>Pablo Lázaro Garay</b></span><span>Portfolio personal · Maestro en formación</span><a href="#inicio">Volver arriba ↑</a></footer>
+  <script>
+    const menuButton=document.querySelector('.menu');const nav=document.querySelector('nav');menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',open);menuButton.textContent=open?'×':'☰'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.textContent='☰'}));document.getElementById('year').textContent=new Date().getFullYear();
+
+    const pabloAgeNode=document.getElementById('pablo-age');
+    function updatePabloAge(){const today=new Date();let age=today.getFullYear()-2007;const birthdayThisYear=new Date(today.getFullYear(),6,11);if(today<birthdayThisYear)age--;if(pabloAgeNode)pabloAgeNode.textContent=String(age)}
+    updatePabloAge();setInterval(updatePabloAge,6*60*60*1000);
+  </script>
+</body>
+</html>
+
+
+
+
